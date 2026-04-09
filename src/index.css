@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    border-color: #e5e7eb;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background: #F9F8F1;
+    color: #121212;
+  }
+
+  h1, h2 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+  }
+
+  h3, h4, h5, h6 {
+    font-family: 'Instrument Serif', serif;
+    font-weight: 400;
+  }
+
+  h1 em, h2 em, h3 em {
+    font-style: italic;
+    font-family: 'Instrument Serif', serif;
+  }
+}
